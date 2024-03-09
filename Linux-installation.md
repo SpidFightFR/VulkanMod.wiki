@@ -1,9 +1,9 @@
 # Installation on Linux explained step by step
 
 ## Introduction
-It can be tricky for a newcomer to make the mod work, especially if you have a DIY-distro such as Archlinux, Voidlinux, Gentoo or Nix. <br>
+It can be tricky for a newcomer to make the mod work, especially if you have a DIY-distro such as Archlinux, Voidlinux, Gentoo or NixOS. <br>
 This wiki page will explain to you the basics of Vulkan on linux, and will provide you several installation guides, depending on your distribution. <br>
-If you made sure to install the mod in the correct conditions (refer to the [install](./Install.md) wiki page)
+If you made sure to install the mod in the correct conditions (refer to the [install](./Install.md) wiki page) and yet the mod doesn't start, make sure you have the Vulkan libs installed.
 
 First of all you must know that in the Linux world, there are 2 types of drivers (also called modules), both don't do the same thing:
 
@@ -23,7 +23,7 @@ Most of open-source Vulkan drivers on linux are provided by the [mesa stack](htt
 
 A handful of examples, for the Vulkan API:
 -   `radeon-vulkan` (a.k.a `RADV`) for AMD GPUs (Open-source - mesa stack)
--   `amdvlk` for AMD GPUs (Open-source - mesa stack)
+-   `amdvlk` for AMD GPUs (Open-source - AMD)
 -   `vulkan-intel` for intel GPUs (Open-source - mesa stack)
 -   `nvidia-vulkan` (a.k.a `NVK`) for nvidia GPUs (Open-source - mesa stack)
 
