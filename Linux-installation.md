@@ -1,1 +1,61 @@
-Here, we'll take a look on how to install the required tools and the vulkanmod on linux.
+# Installation on Linux explained step by step
+
+## Introduction
+It can be tricky for a newcomer to make the mod work, especially if you have a DIY-distro such as Archlinux, Voidlinux, Gentoo or Nix. <br>
+This wiki page will explain to you the basics of Vulkan on linux, and will provide you several installation guides, depending on your distribution. <br>
+If you made sure to install the mod in the correct conditions (refer to the [install](./Install.md) wiki page)
+
+First of all you must know that in the Linux world, there are 2 types of drivers (also called modules), both don't do the same thing:
+
+### Kernel Modules
+They are baked into the kernel if they are open source, or integrated with the Dynamic Kernel Module System (DKMS). These are in charge of making your GPU comprehend instructions sent by the kernel. <br>
+
+Here are a few example of them:
+- `AMDGPU` for AMD GPUs (Open-source)
+- `i915` for Intel GPUs (Open-source)
+- `nvidia` for Nvidia GPUs (Proprietary)
+- `nouveau` for Nvidia GPUs as well (Open-source)
+
+### Userspace modules
+Those are installed by the user, in the userspace (hence, name), the system could theorically run without them, but in our case, they provide drivers and libraries for graphical APIs (such as Vulkan). <br>
+
+Most of open-source Vulkan drivers on linux are provided by the [mesa stack](https://www.mesa3d.org/). <br>
+
+A handful of examples, for the Vulkan API:
+-   `radeon-vulkan` (a.k.a `RADV`) for AMD GPUs (Open-source - mesa stack)
+-   `amdvlk` for AMD GPUs (Open-source - mesa stack)
+-   `vulkan-intel` for intel GPUs (Open-source - mesa stack)
+-   `nvidia-vulkan` (a.k.a `NVK`) for nvidia GPUs (Open-source - mesa stack)
+
+
+# How to install Vulkan userspace driver
+Make sure to follow the steps according to your linux distribution and your configuration (Open vs Proprietary). <br>
+
+## Nvidia
+
+### Proprietary
+For nvidia proprietary only we'll see how to install both the kernel module and the userspace Vulkan module. <br>
+We recommend installing the DKMS version of the kernel module, as it will rebuild itself for the kernel updates overtime automatically. <br>
+
+#### Debian (and derivatives, e.g Ubuntu; Zorin; Mint; PopOS)
+
+1. We install the drivers (kernel + userspace modules)      <br>
+`# apt install nvidia-driver-dkms firmware-misc-nonfree`    <br>
+
+1. You should reboot your machine afterwards                <br>
+`# reboot`                                                  <br>
+
+#### Archlinux
+
+1. We install the drivers (kernel + userspace modules)
+`# pacman -S nvidia-dkms nvidia-settings nvidia-utils`
+
+1. You should reboot your machine afterwards
+`# reboot`
+#### Voidlinux
+
+### Open-Source (not recommended as of 09/03/2024)
+
+## AMD
+
+## Intel
