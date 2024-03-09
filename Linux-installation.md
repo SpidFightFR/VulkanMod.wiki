@@ -1,1 +1,1 @@
-init
+Here, we'll take a look on how to install the required tools and the vulkanmod on linux.
