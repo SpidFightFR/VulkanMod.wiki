@@ -47,11 +47,9 @@ We recommend installing the DKMS version of the kernel module, as it will rebuil
 ### Nvidia - Open-source (not recommended as of 09/03/2024)
 -->
 
-### AMD
-
-### Intel
-
-
+### AMD & Intel
+1. We need to install the mesa vulkan modules               <br>
+`sudo apt install mesa-vulkan-drivers`                      <br>
 
 
 ## <a href="https://archlinux.org/"> <img src="./pics/Arch.svg" width="20" height="20"/> </a> Archlinux (and derivatives, Arco, EndeavourOS, Artix, Manjaro)
@@ -77,9 +75,13 @@ makepkg -si;
 > Note: Unlike the Proprietary driver, a reboot is not required.    <br>
 
 ### AMD
+1. We need to install the RADV module                               <br>
+`sudo pacman -S vulkan-radeon`                                      <br>
+
 
 ### Intel
-
+1. We need to install the vulkan intel module                       <br>
+`sudo pacman -S vulkan-intel`                                       <br>
 
 
 
@@ -97,9 +99,12 @@ makepkg -si;
 -->
 
 ### AMD
+1. We need to install the RADV module                               <br>
+`sudo xbps-install -S mesa-vulkan-radeon`                           <br>
 
 ### Intel
-
+1. We need to install the Vulkan intel module                      <br>
+`sudo xbps-install -S mesa-vulkan-intel`                           <br>
 
 
 
@@ -117,6 +122,6 @@ For the proprietary driver, you should install the package provided by RPM Fusio
 ### Nvidia - Open-source (not recommended as of 09/03/2024)
 -->
 
-### AMD
-
-### Intel
+### AMD & Intel
+1. We need to install the vulkan modules for both Intel and AMD GPUs    <br>
+`dnf install mesa-vulkan-drivers`                                       <br>
