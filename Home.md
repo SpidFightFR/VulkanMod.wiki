@@ -24,7 +24,7 @@ Most launchers are fine, but we would generally recommend using a legit launcher
 Not yet, We are working on them but there's still a long way to go. No ETA at this moment.
 
 ### What about mod compatibility?
-Check the [incompatible mods page](./Incompatible-mods.md).
+Check the [incompatible mods page](./Incompatible-mods).
 
 ### What about Linux and macOS?
 You shouldn't encounter any issues with using VulkanMod on Linux, for help on how to install it on Linux, please check out [the linux install guide](./Linux-installation.md). <br>
