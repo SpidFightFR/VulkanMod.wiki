@@ -43,7 +43,9 @@ We recommend installing the DKMS version of the kernel module, as it will rebuil
 1. You should reboot your machine afterwards                <br>
 `sudo reboot`                                               <br>
 
+<!-- Unsupported yet
 ### Nvidia - Open-source (not recommended as of 09/03/2024)
+-->
 
 ### AMD
 
@@ -61,7 +63,18 @@ We recommend installing the DKMS version of the kernel module, as it will rebuil
 1. You should reboot your machine afterwards                <br>
 `sudo reboot`                                               <br>
 
-### Nvidia - Open-source (not recommended as of 09/03/2024)
+### Nvidia - Open-source (Experimental - not recommended as of 09/03/2024)
+>As of 10/03/24, nvk is only accessible through the AUR as a git version. <br>
+>The module should make its way by default [soon-ish](https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/27832). <br>
+
+1. To install the git version (without an aur helper)
+```
+git clone https://aur.archlinux.org/vulkan-nouveau-git.git;
+cd vulkan-nouveau-git;
+makepkg -si;
+```
+
+> Note: Unlike the Proprietary driver, a reboot is not required.    <br>
 
 ### AMD
 
@@ -79,7 +92,9 @@ We recommend installing the DKMS version of the kernel module, as it will rebuil
 1. You should reboot your machine afterwards                <br>
 `sudo reboot`                                               <br>
 
+<!-- Unsuported yet
 ### Nvidia - Open-source (not recommended as of 09/03/2024)
+-->
 
 ### AMD
 
@@ -98,7 +113,9 @@ For the proprietary driver, you should install the package provided by RPM Fusio
 1. You should reboot your machine afterwards                <br>
 `sudo reboot`                                               <br>
 
+<!-- Unsuported yet
 ### Nvidia - Open-source (not recommended as of 09/03/2024)
+-->
 
 ### AMD
 
