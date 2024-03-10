@@ -3,7 +3,7 @@
 ## Introduction
 It can be tricky for a newcomer to make the mod work, especially if you have a DIY-distro such as Archlinux, Voidlinux, Gentoo or NixOS. <br>
 This wiki page will explain to you the basics of Vulkan on linux, and will provide you several installation guides, depending on your distribution. <br>
-If you made sure to install the mod in the correct conditions (refer to the [install](./Install.md) wiki page) and yet the mod doesn't start, make sure you have the Vulkan libs installed.
+If you made sure to install the mod in the correct conditions (refer to the [install](./Install) wiki page) and yet the mod doesn't start, make sure you have the Vulkan libs installed.
 
 First of all you must know that in the Linux world, there are 2 types of drivers (also called modules), both don't do the same thing:
 
@@ -20,12 +20,12 @@ Here are a few example of them:
 Those are installed by the user, in the userspace (hence, name), the system could theorically run without them, but in our case, they provide drivers and libraries for graphical APIs (such as Vulkan). <br>
 
 Most of open-source Vulkan drivers on linux are provided by the [mesa stack](https://www.mesa3d.org/). <br>
+For sake of simplifying the wiki, we'll focus on the mesa stack and the proprietary solution for nvidia only.
 
 A handful of examples, for the Vulkan API:
--   `radeon-vulkan` (a.k.a `RADV`) for AMD GPUs (Open-source - mesa stack)
--   `amdvlk` for AMD GPUs (Open-source - AMD)
--   `vulkan-intel` for intel GPUs (Open-source - mesa stack)
--   `nvidia-vulkan` (a.k.a `NVK`) for nvidia GPUs (Open-source - mesa stack)
+-   `radeon-vulkan` (a.k.a `RADV`) for AMD GPUs (Open-source)
+-   `vulkan-intel` for intel GPUs (Open-source)
+-   `nvidia-vulkan` (a.k.a `NVK`) for nvidia GPUs (Open-source)
 
 
 # How to install Vulkan userspace driver
@@ -43,7 +43,7 @@ We recommend installing the DKMS version of the kernel module, as it will rebuil
 1. You should reboot your machine afterwards                <br>
 `sudo reboot`                                               <br>
 
-### Open-Source (not recommended as of 09/03/2024)
+### Nvidia - Open-source (not recommended as of 09/03/2024)
 
 ### AMD
 
@@ -52,7 +52,7 @@ We recommend installing the DKMS version of the kernel module, as it will rebuil
 
 
 
-## Archlinux (and derivatives, Arco, EndeavourOS, Artix, Manjaro)
+## <a href="https://archlinux.org/"> <img src="./pics/Arch.svg" width="20" height="20"/> </a> Archlinux (and derivatives, Arco, EndeavourOS, Artix, Manjaro)
 
 ### Nvidia - Proprietary
 1. We install the drivers (kernel + userspace modules)      <br>
@@ -61,7 +61,7 @@ We recommend installing the DKMS version of the kernel module, as it will rebuil
 1. You should reboot your machine afterwards                <br>
 `sudo reboot`                                               <br>
 
-### Open-Source (not recommended as of 09/03/2024)
+### Nvidia - Open-source (not recommended as of 09/03/2024)
 
 ### AMD
 
@@ -79,7 +79,7 @@ We recommend installing the DKMS version of the kernel module, as it will rebuil
 1. You should reboot your machine afterwards                <br>
 `sudo reboot`                                               <br>
 
-### Open-Source (not recommended as of 09/03/2024)
+### Nvidia - Open-source (not recommended as of 09/03/2024)
 
 ### AMD
 
@@ -98,7 +98,7 @@ For the proprietary driver, you should install the package provided by RPM Fusio
 1. You should reboot your machine afterwards                <br>
 `sudo reboot`                                               <br>
 
-### Open-Source (not recommended as of 09/03/2024)
+### Nvidia - Open-source (not recommended as of 09/03/2024)
 
 ### AMD
 
