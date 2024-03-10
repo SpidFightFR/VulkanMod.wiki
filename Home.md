@@ -27,13 +27,14 @@ Not yet, We are working on them but there's still a long way to go. No ETA at th
 Check the [incompatible mods page](./Incompatible-mods).
 
 ### What about Linux and macOS?
-You shouldn't encounter any issues with using VulkanMod on Linux, for help on how to install it on Linux, please check out [the linux install guide](./Linux-installation.md). <br>
+You shouldn't encounter any issues with using VulkanMod on Linux, for help on how to install it on Linux, please check out [the linux install guide](./Linux-installation). <br>
 Native Wayland support has been added in 0.3.6, ensure you are running the latest update.
 
 ### I still have issues, where can I get help?
-For assistance, visit our #support channel. Include launcher, logs or crash reports, steps to reproduce and list of installed mods for a quick and effective problem solving.
+For assistance, visit our [issue tab](https://github.com/xCollateral/VulkanMod/issues).                                             <br>
+Include launcher, logs or crash reports, steps to reproduce and list of installed mods for a quick and effective problem solving.   <br>
 
 
 ## Useful links
-Server Invite Link: https://discord.gg/FVXg7AYR2Q
-Our website (by Dekomori): https://vkminecraft.dev
+Server Invite Link: https://discord.gg/FVXg7AYR2Q       <br>
+Our website (by Dekomori): https://vkminecraft.dev      <br>
