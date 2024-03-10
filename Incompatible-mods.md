@@ -7,7 +7,7 @@
 >Make sure you are running the default configurations and have no additional mods installed before reporting.   <br><br>
 >Thanks to everyone who contributed!
 
-## Crashes:
+## Crashes
 - Better Clouds 1.4.6
 - Custom Crosshair Mod v1.5.3
 - Customizable Player Models v0.6.13a
@@ -37,7 +37,7 @@
 - Xaero's Minimap v23.9.3    (freezes on line frame buffer creation)
 - Xaero's World Map v1.37.2
 
-## Broken Visuals:
+## Broken Visuals
 - Advancements Plaques 1.5.1    (unplayable)
 - Auto HUD 6.5.1    (unplayable)
 - Blur 3.1.1    (no blur)
@@ -65,7 +65,7 @@
 - Voxy
 - Wraith Waystone
 
-## Tested on:
+## Tested on
 - Minecraft 1.20.2
 - Fabric Loader 0.15.3
 - Fabric API 0.91.2
