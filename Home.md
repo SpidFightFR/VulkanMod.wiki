@@ -1,4 +1,4 @@
-# Welcome to the VulkanMod wiki!
+# <a href="https://github.com/xCollateral/VulkanMod"> <img src="./pics/Vlogo.png" width="30" height="30"/> </a>  Welcome to the VulkanMod wiki!
 
 This Wiki was made a main database of knowledge we have about the vulkanmod, <br>
 if you have a question, the answer is here ! <br>
@@ -36,5 +36,5 @@ Include launcher, logs or crash reports, steps to reproduce and list of installe
 
 
 ## Useful links
-Server Invite Link: https://discord.gg/FVXg7AYR2Q       <br>
-Our website (by Dekomori): https://vkminecraft.dev      <br>
+#### <a href="https://discord.gg/FVXg7AYR2Q"><img src="./pics/Discord.svg" width="13" height="13" border="0"/></a>  Server Invite Link: https://discord.gg/FVXg7AYR2Q
+#### <a href="https://vkminecraft.dev"><img src="./pics/Vlogo.png" width="13" height="13" border="0"/></a>          Our website (by Dekomori): https://vkminecraft.dev
