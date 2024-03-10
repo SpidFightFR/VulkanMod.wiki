@@ -4,7 +4,7 @@
 ## [Updated on 14.01.24]
 >Any mods that use OpenGL calls are not supported and are guaranteed to be broken.                              <br>
 >Help us, by testing the mods in the "Need Verification" list on your system, or by testing other mods.         <br>
->Make sure you are running the default configurations and have no additional mods installed before reporting.   <br>
+>Make sure you are running the default configurations and have no additional mods installed before reporting.   <br><br>
 >Thanks to everyone who contributed!
 
 ## Crashes:
