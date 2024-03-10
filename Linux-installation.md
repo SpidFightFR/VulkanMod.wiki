@@ -34,7 +34,7 @@ Make sure to follow the steps according to your linux distribution and your conf
 For nvidia proprietary only we'll see how to install both the kernel module and the userspace Vulkan module. <br>
 We recommend installing the DKMS version of the kernel module, as it will rebuild itself for the kernel updates overtime automatically. <br>
 
-## Debian (and derivatives, e.g Ubuntu; Zorin; Mint; PopOS)
+## <a href="https://www.debian.org"> <img src="./pics/Debian.svg" width="20" height="20"/> </a> Debian (and derivatives, e.g Ubuntu; Zorin; Mint; PopOS)
 
 ### Nvidia - Proprietary
 1. We install the drivers (kernel + userspace modules)      <br>
@@ -70,7 +70,7 @@ We recommend installing the DKMS version of the kernel module, as it will rebuil
 
 
 
-## Voidlinux
+## <a href="https://voidlinux.org/"> <img src="./pics/Void.svg" width="20" height="20"/> </a> Voidlinux
 
 ### Nvidia - Proprietary
 1. We install the drivers (kernel + userspace modules)      <br>
@@ -88,7 +88,7 @@ We recommend installing the DKMS version of the kernel module, as it will rebuil
 
 
 
-## Fedora
+## <a href="https://fedoraproject.org/"> <img src="./pics/Fedora.svg" width="20" height="20"/> </a> Fedora
 ### Nvidia - Proprietary
 For the proprietary driver, you should install the package provided by RPM Fusion <br>
 
